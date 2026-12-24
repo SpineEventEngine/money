@@ -104,6 +104,15 @@ buildscript {
                     io.spine.dependency.local.ToolBase.code,
                     io.spine.dependency.local.ToolBase.fs,
                     io.spine.dependency.local.ToolBase.jvmTools,
+                    // The Compiler plugin requests these members at its own ToolBase
+                    // version, while the CoreJvm Compiler plugin requests the pinned one.
+                    io.spine.dependency.local.ToolBase.gradlePluginApi,
+                    io.spine.dependency.local.ToolBase.rootGradlePlugins,
+                    io.spine.dependency.local.ToolBase.protobufSetupPlugins,
+                    io.spine.dependency.local.ToolBase.javaCode,
+                    io.spine.dependency.local.ToolBase.protoCode,
+                    // The CoreJvm Compiler plugin `2.0.0-M1` requests it at `2.0.0-M1`.
+                    io.spine.dependency.local.ToolBase.archive,
                     io.spine.dependency.local.Logging.lib,
 
                     validation.runtime,
