@@ -111,6 +111,8 @@ buildscript {
                     io.spine.dependency.local.ToolBase.protobufSetupPlugins,
                     io.spine.dependency.local.ToolBase.javaCode,
                     io.spine.dependency.local.ToolBase.protoCode,
+                    // The CoreJvm Compiler plugin `2.0.0-M1` requests it at `2.0.0-M1`.
+                    io.spine.dependency.local.ToolBase.archive,
                     io.spine.dependency.local.Logging.lib,
 
                     validation.runtime,
