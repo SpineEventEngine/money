@@ -1,0 +1,6 @@
+$dokka.format:javadoc-v1
+$dokka.linkExtension:html
+$dokka.location:io.spine.money/Currency.Builder///PointingToDeclaration/io/spine/money/Currency.Builder.html
+$dokka.location:io.spine.money/CurrencyInfo.Builder///PointingToDeclaration/io/spine/money/CurrencyInfo.Builder.html
+$dokka.location:io.spine.money/Money.Builder///PointingToDeclaration/io/spine/money/Money.Builder.html
+io.spine.money
